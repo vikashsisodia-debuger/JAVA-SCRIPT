@@ -1,0 +1,6 @@
+const person = {
+    name : "Vikash-Sisodia",
+    age : 20
+};
+const newPerson = {...person,age: 19,address: "chaumahan-mathura"};
+console.log(newPerson);
